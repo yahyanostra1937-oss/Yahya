@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parfume Yahya</title>
+
+<style>
+body{
+font-family:Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:black;
+color:gold;
+text-align:center;
+padding:30px;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:40px;
+}
+
+.product{
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+width:220px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.product img{
+width:100%;
+border-radius:10px;
+}
+
+.product span{
+display:block;
+font-size:20px;
+color:green;
+margin:10px 0;
+font-weight:bold;
+}
+
+.product a{
+display:inline-block;
+background:black;
+color:white;
+padding:10px 15px;
+text-decoration:none;
+border-radius:5px;
+}
+
+.product a:hover{
+background:gold;
+color:black;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+color:white;
+}
+
+/* WhatsApp button */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+font-size:28px;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Parfume Yahya</h1>
+<p>Les meilleurs parfums orientaux</p>
+</header>
+
+<section class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539">
+<h3>Musc Blanc</h3>
+<p>Parfum huile longue durée</p>
+<span>50 DH</span>
+<a href="https://wa.me/212694207145">Commander</a>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad">
+<h3>Oud Royal</h3>
+<p>Parfum oriental intense</p>
+<span>80 DH</span>
+<a href="https://wa.me/212694207145">Commander</a>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1615634262417-53a4f9e3d7b3">
+<h3>Amber Gold</h3>
+<p>Parfum oriental élégant</p>
+<span>70 DH</span>
+<a href="https://wa.me/212694207145">Commander</a>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Parfume Yahya</p>
+</footer>
+
+<a href="https://wa.me/212694207145" class="whatsapp">💬</a>
+
+</body>
+</html>
